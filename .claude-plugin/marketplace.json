@@ -1,0 +1,20 @@
+{
+  "name": "lassiter",
+  "owner": {
+    "name": "Lassiter Gregg"
+  },
+  "description": "Lassiter's agent skills, as an installable Claude Code plugin.",
+  "plugins": [
+    {
+      "name": "lassiter-skills",
+      "source": "./",
+      "description": "Lassiter's agent skills for engineering and productivity — transplanted from real projects.",
+      "category": "engineering",
+      "keywords": [
+        "skills",
+        "engineering",
+        "productivity"
+      ]
+    }
+  ]
+}
